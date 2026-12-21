@@ -31,4 +31,4 @@ modules:
     sources:
       - type: git
         url: https://git.lsfg-vk.dev/lsfg-vk.git
-        commit: 2333707d55b68ddd8066fd95404c3b7d07e00d3a # 2.0.0
+        commit: c75507c6896ca57c65aac4f90f655f5f8814be4b # 2.1.0
